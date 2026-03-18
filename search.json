@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "秦红阳的个人主页",
+    "section": "",
+    "text": "欢迎来到我的主页\n\n关于我\n\n学号: 2025303110011\n专业: 生态学\n兴趣: 数据分析、机器学习\n\n\n\n技能\n\nR 语言\nPython\nQuarto"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "关于我",
+    "section": "",
+    "text": "我是秦红阳，目前就读于华中农业大学，专业是生态学。我对数据科学和可重复性研究充满热情，正在学习 Quarto 和文学化编程。\n\n\n\n邮箱: 3371024636@qq.com"
+  },
+  {
+    "objectID": "about.html#联系方式",
+    "href": "about.html#联系方式",
+    "title": "关于我",
+    "section": "",
+    "text": "邮箱: 3371024636@qq.com"
+  }
+]
